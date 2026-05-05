@@ -1,0 +1,11 @@
+yfinance
+pandas
+matplotlib
+numpy
+scipy
+statsmodels
+arch
+tensorflow
+optuna
+ipykernel
+curl_cffi
